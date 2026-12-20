@@ -1,6 +1,6 @@
 # k-nn-loader
 
-K1717 · 批次数据加载 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1717 · 批次数据加载 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 有状态小批次（Mini-Batch）数据加载游标，支持 drop_last 尾批策略并保证批次范围不越界。
 
@@ -11,7 +11,7 @@ K1717 · 批次数据加载 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import nn_loader;`：
 
 ```sh
-k add kense-labs/k-nn-loader --version "^0.1.0"
+k add kense-labs/k-nn-loader --version "^0.1.1"
 k lock
 k audit
 ```
