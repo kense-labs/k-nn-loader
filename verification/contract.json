@@ -1,0 +1,8 @@
+{
+  "scope": "有状态小批次（Mini-Batch）数据加载游标，支持 drop_last 尾批策略并保证批次范围不越界。",
+  "domain": "样本总数、批大小、当前游标与 drop_last 策略共 24 组状态。",
+  "mutant": [
+    "    if drop_last && remain < batch_size {",
+    "    if drop_last && remain <= batch_size {"
+  ]
+}
