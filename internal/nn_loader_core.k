@@ -1,4 +1,4 @@
-namespace core;
+namespace nn_loader_core;
 
 import std;
 

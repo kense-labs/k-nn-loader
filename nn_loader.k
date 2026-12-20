@@ -1,7 +1,7 @@
 namespace nn_loader;
 
 import std;
-import .internal.core;
+import .internal.nn_loader_core;
 
 struct LoaderState {
     total:      i64  = 0,
@@ -37,7 +37,7 @@ fn next_batch(st: LoaderState&) -> BatchSlice {
     if drop_last && remain < batch_size {
         return BatchSlice { ok: false, rc: 2, .. };
     }
-    let take = core::min_i64(batch_size, remain);
+    let take = nn_loader_core::min_i64(batch_size, remain);
     let s = st.cursor;
     st.cursor = s + take;
     return BatchSlice { ok: true, rc: 0, start: s, end: s + take, size: take };
