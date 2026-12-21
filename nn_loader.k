@@ -18,13 +18,13 @@ struct BatchSlice {
     size:  i64  = 0,
 }
 
-fn loader_diagnostic(rc: i64) -> const u8[:] {
+inline fn loader_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid loader configuration"; }
     return "epoch exhausted";
 }
 
-fn next_batch(st: LoaderState&) -> BatchSlice {
+inline fn next_batch(st: LoaderState&) -> BatchSlice {
     if st.total < 1 || st.batch_size < 1 || st.cursor < 0 || st.cursor > st.total {
         return BatchSlice { ok: false, rc: 1, .. };
     }
